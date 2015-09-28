@@ -14,6 +14,7 @@ If you are interested in using this for your community or organization follow me
 
 ### For Developers
 [[Contributing]]
+
 [[Personal Development]]
 
 ##License
