@@ -2,6 +2,7 @@
 
 ##What is LAZ
 LAZ is an open source social network made simple. Simple to the fact that:
+
 1. It built on to of [Laravel](http://laravel.com)
 2. The syntax and namespacing defines exactly what it's actually doing.
 3. Detail and Design has been integrated into it.
