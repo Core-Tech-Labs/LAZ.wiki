@@ -10,7 +10,7 @@
 6. Redis
 7. New Relic (**Optional**)
 
-To better contribute to the code base of LAZ you would need to have a solid understanding of these Laravel Function:
+To better contribute to the code base of LAZ you would need to have a solid understanding of the following:
 
 1. [Eloquent ORM](https://laravel.com/docs/5.1/eloquent)
 2. Basic MVC Structuring
