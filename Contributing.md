@@ -43,7 +43,7 @@ For the actual View pages you can navigate to [here](https://github.com/Core-Tec
 LAZ uses `gulpfile.js` in the root of the directory. The main editable CSS file is located [here](https://github.com/Core-Tech-Labs/LAZ/blob/master/resources/assets/css/laz.css) 
 
 ###For Users Default Profile Picture:
-[AvatarCropper](https://github.com/Core-Tech-Labs/LAZ/tree/master/resources/assets/js/Avatar). `App.js` has the Main ReactClass and `AvatarCropper.js` has the extensive/supportive classes. You can Dig deeper into how it actually work by visiting [DropsOfSerenity React Avatar Cropper](https://github.com/DropsOfSerenity/react-avatar-cropper)
+[AvatarCropper](https://github.com/Core-Tech-Labs/LAZ/tree/master/resources/assets/js/Avatar). `App.js` has the Main ReactClass and `AvatarCropper.js` has the extensive/supportive classes. You can Dig deeper into how it actually works by visiting [DropsOfSerenity React Avatar Cropper](https://github.com/DropsOfSerenity/react-avatar-cropper)
 
 ###For Users News Feed:
 This aspect of the application is 30% complete. [PostFeed.js](https://github.com/Core-Tech-Labs/LAZ/blob/master/resources/assets/js/FeedPost/PostFeed.js) is the file that controls the NewsFeed on the Users Profile. It also uses [socket.js](https://github.com/Core-Tech-Labs/LAZ/blob/master/socket.js) and [FeedPost.php](https://github.com/Core-Tech-Labs/LAZ/blob/master/app/Events/FeedPosted.php) which is a Laravel Broadcast Event Handler.
